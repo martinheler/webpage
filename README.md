@@ -2,12 +2,13 @@
 
 My personal webpage, with my experience, skills, education and certifications.
 
-Once GitHub Pages is enabled, it is served at <https://martinheler.github.io/webpage/>.
+Live at <https://martinheler.github.io/webpage/>.
 
 ## Files
 
 - `index.html`: page content
 - `style.css`: styles, with light and dark mode and a mobile layout
+- `.github/workflows/deploy.yml`: publishes the site to GitHub Pages
 
 It is plain HTML and CSS, with no build step or dependencies.
 
@@ -27,4 +28,6 @@ Then go to <http://localhost:8000>.
 
 ## Publish
 
-GitHub Pages deploys from the `main` branch, root folder. Every push to `main` updates the site.
+Every push to `main` runs the GitHub Actions workflow, which publishes `index.html` and `style.css`. If you add images or other files, add them to the "Collect site files" step.
+
+In the repository, **Settings → Pages → Source** must be set to **GitHub Actions**.
