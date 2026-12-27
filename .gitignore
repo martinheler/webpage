@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Personal documents (contain phone number and email)
+*CV*.md
+*CV*.pdf
+*CV*.docx
